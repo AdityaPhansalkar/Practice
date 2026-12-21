@@ -12,7 +12,7 @@ int main()
   }
   char *c=(char*)p;
   for(int i=0;i<size;i+=4096){
-    //c[i]=1;
+    c[i]=1;
   }
   printf("touched %zu pages\n", size/4096);
   munmap(p,size);
